@@ -3,6 +3,8 @@
 # PulseForge Gym Management Web
 
 [![CI](https://github.com/tahadeab/gym-management-system/actions/workflows/ci.yml/badge.svg)](https://github.com/tahadeab/gym-management-system/actions/workflows/ci.yml)
+[![Desktop Release](https://github.com/tahadeab/gym-management-system/actions/workflows/desktop-release.yml/badge.svg)](https://github.com/tahadeab/gym-management-system/actions/workflows/desktop-release.yml)
+[![Windows Installer](https://img.shields.io/github/v/release/tahadeab/gym-management-system?style=flat&logo=github)](https://github.com/tahadeab/gym-management-system/releases/latest)
 
 > **Important:** This is the modern React/tRPC web application. It is different from the legacy Electron repository [`GYM-Management-System`](https://github.com/tahadeab/GYM-management-system), whose `npm run web` command only serves a small static inspection page. If you see a page with one welcome button, you launched the legacy repository rather than this application.
 
