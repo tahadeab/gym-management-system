@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320" role="img" aria-label="PulseForge Gym Management">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#0ea5e9"/>
+    </linearGradient>
+  </defs>
+  <rect width="1280" height="320" rx="24" fill="url(#g)"/>
+  <circle cx="1150" cy="40" r="140" fill="#ffffff" fill-opacity="0.06"/>
+  <circle cx="1210" cy="280" r="180" fill="#ffffff" fill-opacity="0.05"/>
+  <text x="56" y="118" font-family="Segoe UI, Arial, sans-serif" font-size="56" font-weight="800" fill="#ffffff">PulseForge Gym Management</text>
+  <text x="56" y="170" font-family="Segoe UI, Arial, sans-serif" font-size="24" font-weight="400" fill="#ffffff" fill-opacity="0.85">Bilingual gym operations platform · React + tRPC + Electron</text>
+  <rect x="56" y="214" width="132" height="40" rx="20" fill="#ffffff" fill-opacity="0.12" stroke="#ffffff" stroke-opacity="0.25"/><text x="122" y="240" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="600" fill="#ffffff">React 19</text><rect x="200" y="214" width="84" height="40" rx="20" fill="#ffffff" fill-opacity="0.12" stroke="#ffffff" stroke-opacity="0.25"/><text x="242" y="240" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="600" fill="#ffffff">tRPC</text><rect x="296" y="214" width="120" height="40" rx="20" fill="#ffffff" fill-opacity="0.12" stroke="#ffffff" stroke-opacity="0.25"/><text x="356" y="240" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="600" fill="#ffffff">Drizzle</text><rect x="428" y="214" width="72" height="40" rx="20" fill="#ffffff" fill-opacity="0.12" stroke="#ffffff" stroke-opacity="0.25"/><text x="464" y="240" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="600" fill="#ffffff">PWA</text>
+</svg>
