@@ -1,5 +1,7 @@
 # PulseForge Gym Management Web
 
+[![CI](https://github.com/tahadeab/gym-management-system/actions/workflows/ci.yml/badge.svg)](https://github.com/tahadeab/gym-management-system/actions/workflows/ci.yml)
+
 > **Important:** This is the modern React/tRPC web application. It is different from the legacy Electron repository [`GYM-Management-System`](https://github.com/tahadeab/GYM-management-system), whose `npm run web` command only serves a small static inspection page. If you see a page with one welcome button, you launched the legacy repository rather than this application.
 
 PulseForge Gym Management is a production-oriented bilingual gym operations platform for staff and administrators. It combines a responsive React dashboard, a database-backed TypeScript API, financial reporting, member and subscription lifecycle management, class bookings, attendance, trainer management, personal training, and an installable Progressive Web App (PWA).
@@ -141,9 +143,9 @@ All protected business procedures must remain behind authentication and administ
 
 ## Arabic summary
 
-PulseForge Gym Management هو نظام احترافي لإدارة الجيم مبني على React وTypeScript وtRPC وقاعدة بيانات MySQL/TiDB. يدعم إدارة الأعضاء والاشتراكات والمدفوعات والتقارير المالية وتصدير XLSX والحضور والمدربين والحصص والحجوزات والتدريب الشخصي من خلال لوحة تحكم متجاوبة.
+PulseForge Gym Management ┘ç┘ê ┘å╪╕╪º┘à ╪º╪¡╪¬╪▒╪º┘ü┘è ┘ä╪Ñ╪»╪º╪▒╪⌐ ╪º┘ä╪¼┘è┘à ┘à╪¿┘å┘è ╪╣┘ä┘ë React ┘êTypeScript ┘êtRPC ┘ê┘é╪º╪╣╪»╪⌐ ╪¿┘è╪º┘å╪º╪¬ MySQL/TiDB. ┘è╪»╪╣┘à ╪Ñ╪»╪º╪▒╪⌐ ╪º┘ä╪ú╪╣╪╢╪º╪í ┘ê╪º┘ä╪º╪┤╪¬╪▒╪º┘â╪º╪¬ ┘ê╪º┘ä┘à╪»┘ü┘ê╪╣╪º╪¬ ┘ê╪º┘ä╪¬┘é╪º╪▒┘è╪▒ ╪º┘ä┘à╪º┘ä┘è╪⌐ ┘ê╪¬╪╡╪»┘è╪▒ XLSX ┘ê╪º┘ä╪¡╪╢┘ê╪▒ ┘ê╪º┘ä┘à╪»╪▒╪¿┘è┘å ┘ê╪º┘ä╪¡╪╡╪╡ ┘ê╪º┘ä╪¡╪¼┘ê╪▓╪º╪¬ ┘ê╪º┘ä╪¬╪»╪▒┘è╪¿ ╪º┘ä╪┤╪«╪╡┘è ┘à┘å ╪«┘ä╪º┘ä ┘ä┘ê╪¡╪⌐ ╪¬╪¡┘â┘à ┘à╪¬╪¼╪º┘ê╪¿╪⌐.
 
-يدعم النظام **اللغة الإنجليزية باتجاه LTR واللغة العربية باتجاه RTL** مع حفظ اختيار اللغة. كما يمكن تثبيت نسخة الويب كتطبيق PWA، ويوجد تطبيق Expo مستقل للموبايل يتصل بنفس الخادم باستخدام `EXPO_PUBLIC_API_URL` ورمز جلسة Bearer صالح.
+┘è╪»╪╣┘à ╪º┘ä┘å╪╕╪º┘à **╪º┘ä┘ä╪║╪⌐ ╪º┘ä╪Ñ┘å╪¼┘ä┘è╪▓┘è╪⌐ ╪¿╪º╪¬╪¼╪º┘ç LTR ┘ê╪º┘ä┘ä╪║╪⌐ ╪º┘ä╪╣╪▒╪¿┘è╪⌐ ╪¿╪º╪¬╪¼╪º┘ç RTL** ┘à╪╣ ╪¡┘ü╪╕ ╪º╪«╪¬┘è╪º╪▒ ╪º┘ä┘ä╪║╪⌐. ┘â┘à╪º ┘è┘à┘â┘å ╪¬╪½╪¿┘è╪¬ ┘å╪│╪«╪⌐ ╪º┘ä┘ê┘è╪¿ ┘â╪¬╪╖╪¿┘è┘é PWA╪î ┘ê┘è┘ê╪¼╪» ╪¬╪╖╪¿┘è┘é Expo ┘à╪│╪¬┘é┘ä ┘ä┘ä┘à┘ê╪¿╪º┘è┘ä ┘è╪¬╪╡┘ä ╪¿┘å┘ü╪│ ╪º┘ä╪«╪º╪»┘à ╪¿╪º╪│╪¬╪«╪»╪º┘à `EXPO_PUBLIC_API_URL` ┘ê╪▒┘à╪▓ ╪¼┘ä╪│╪⌐ Bearer ╪╡╪º┘ä╪¡.
 
 ## License
 
