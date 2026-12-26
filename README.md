@@ -13,6 +13,12 @@ PulseForge Gym Management is a production-oriented bilingual gym operations plat
 
 The product supports **English with LTR layout** and **Arabic with RTL layout**. The selected language is persisted in the browser and can be changed without a page reload. The same backend can also serve the companion Expo mobile application.
 
+## Screenshot
+
+![PulseForge Gym Management sign-in screen](docs/screenshot-home.png)
+
+*Sign-in screen — dark theme with English/Arabic (RTL) language switch.*
+
 ## Product scope
 
 | Module | Included capabilities |
