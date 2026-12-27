@@ -7,7 +7,9 @@
 [![Windows Installer](https://img.shields.io/github/v/release/tahadeab/gym-management-system?style=flat&logo=github)](https://github.com/tahadeab/gym-management-system/releases/latest)
 [![CodeQL](https://github.com/tahadeab/gym-management-system/actions/workflows/codeql.yml/badge.svg)](https://github.com/tahadeab/gym-management-system/actions/workflows/codeql.yml)
 
-> **Important:** This is the modern React/tRPC web application. It is different from the legacy Electron repository [`GYM-Management-System`](https://github.com/tahadeab/GYM-management-system), whose `npm run web` command only serves a small static inspection page. If you see a page with one welcome button, you launched the legacy repository rather than this application.
+> **Important:** This is the modern, actively maintained React/tRPC platform. It supersedes the early prototype [`PulseForge_GYM_Management`](https://github.com/tahadeab/PulseForge_GYM_Management) (archived). **PWA is the primary web path; the Windows installer in [Releases](https://github.com/tahadeab/gym-management-system/releases/latest) is a thin Electron shell around this same web app**, not a separate legacy dashboard.
+
+> **باختصار (30 ثانية):** منصة إدارة صالات رياضية ثنائية اللغة (عربي RTL / إنجليزي LTR): أعضاء، اشتراكات، حجوزات، حضور، تقارير مالية وتصدير XLSX. **جرّبها الآن:** [مثبّت Windows](https://github.com/tahadeab/gym-management-system/releases/latest) أو ثبّتها كـ **PWA** من المتصفح. المسار الأساسي هو PWA، ومثبّت Windows غلاف Electron خفيف لنفس تطبيق الويب.
 
 PulseForge Gym Management is a production-oriented bilingual gym operations platform for staff and administrators. It combines a responsive React dashboard, a database-backed TypeScript API, financial reporting, member and subscription lifecycle management, class bookings, attendance, trainer management, personal training, and an installable Progressive Web App (PWA).
 
@@ -54,37 +56,17 @@ The managed environment supplies platform variables such as `DATABASE_URL`, `JWT
 ## Local development
 
 ```bash
-git clone https://github.com/tahadeab/Gym-Management-Web.git
-cd Gym-Management-Web
+git clone https://github.com/tahadeab/gym-management-system.git
+cd gym-management-system
 pnpm install
 pnpm check
 pnpm test
 pnpm dev
 ```
 
-The development server prints the local URL when it starts. The default application entry is the dashboard. Authentication and protected queries require a configured session and database. On Windows PowerShell, use the same commands from the project directory; do not run `npm run web`, because that command belongs to the legacy Electron repository.
+The development server prints the local URL when it starts. The default application entry is the dashboard. Authentication and protected queries require a configured session and database. Use the commands from the cloned `gym-management-system` directory with pnpm.
 
-For the legacy desktop application, use [`tahadeab/GYM-management-system`](https://github.com/tahadeab/GYM-management-system), run `npm install`, and then `npm start`. For the full modern web dashboard, use this repository and run `pnpm dev`.
-
-## Windows PowerShell troubleshooting
-
-If `npm run web` opens a nearly empty page with a welcome message and one button, inspect the current folder with `Get-Location` and `Get-ChildItem`. You are probably inside the legacy `GYM-Management-System` Electron repository. That repository's `npm run web` command only serves its static inspection files on port 8080; it does not launch the modern React dashboard.
-
-Use the following commands to launch the intended application:
-
-```powershell
-# Modern React Web/PWA dashboard
-cd D:\path\to\Gym-Management-Web
-pnpm install
-pnpm dev
-
-# Legacy Electron desktop application
-cd D:\path\to\GYM-Management-System
-npm install
-npm start
-```
-
-The message `Python was not found; run without arguments to install from the Microsoft Store` means Windows could not find `python3`. The fallback `python -m http.server 8080` may still start through a Windows execution-alias or another available Python command, but it only serves the legacy static page. It is unrelated to the modern web server. Close the old server with `Ctrl+C`, switch to the modern web repository, and run `pnpm dev` instead.
+> The early prototype (`PulseForge_GYM_Management`, archived) is not needed for development or evaluation — everything it offered is superseded by this repository.
 
 ## Production build
 
@@ -109,7 +91,7 @@ Serve the application over HTTPS, open it in a supported browser, and choose **I
 
 ## Mobile companion
 
-The separate project at `/home/ubuntu/gym-management-mobile` is an Expo/React Native application using the same backend. It includes dashboard, members, subscriptions, classes, personal training, attendance, and notification views. Notification rows are currently derived from active subscriptions approaching their end date; native push delivery is a separate deployment feature.
+A companion Expo/React Native mobile application uses the same backend. It includes dashboard, members, subscriptions, classes, personal training, attendance, and notification views. Notification rows are currently derived from active subscriptions approaching their end date; native push delivery is a separate deployment feature.
 
 ```bash
 cd ../gym-management-mobile
@@ -135,7 +117,7 @@ cd ../gym-management-mobile
 npx tsc --noEmit
 ```
 
-The desktop Electron project has its own verification commands documented in its repository. A release should also include browser verification of login, language switching, member CRUD, subscription lifecycle actions, reports, bookings, attendance, and PWA installation metadata.
+A release should also include browser verification of login, language switching, member CRUD, subscription lifecycle actions, reports, bookings, attendance, and PWA installation metadata.
 
 ## Repository layout
 
@@ -168,7 +150,7 @@ Maintained by **taha deab**.
 
 ## Desktop application from the Web build
 
-The desktop application is now a thin Electron shell around this same `gym-management-web` application. It does not use the legacy Electron dashboard UI. Electron starts the production web server from `dist/index.js` on a local loopback port and opens that exact Web interface in a desktop window, preserving the Web dashboard, Arabic/English switching, RTL/LTR behavior, theme controls, route structure, and server-backed data flows.
+The desktop application is a thin Electron shell around this same web application. It does not use the legacy Electron dashboard UI. Electron starts the production web server from `dist/index.js` on a local loopback port and opens that exact Web interface in a desktop window, preserving the Web dashboard, Arabic/English switching, RTL/LTR behavior, theme controls, route structure, and server-backed data flows.
 
 Use `pnpm desktop:dev` to build the Web application and open it in Electron during development. Use `pnpm desktop:dir` to create an unpacked desktop build for local verification. On Windows, use `pnpm desktop:win` to generate `PulseForge-Gym-Management-Setup-<version>.exe` through electron-builder. The command disables implicit GitHub publishing; CI or a manual GitHub Release step should publish the resulting installer.
 
